@@ -1,0 +1,80 @@
+<style>
+.nav-link,.dropdown-item{
+color: #FFDB58;
+font-size: 20px;
+font-family: monospace;
+}
+</style>
+      
+  <nav class="navbar navbar-expand-lg" style="background-color: #0E3386;">
+  <div class="container-fluid">
+  
+  <span class="logo-icon">
+    <img alt="" src="/DietDesk/images/logo_diet.jpg" style="width: 50px;height: 50px;
+    border-radius: 30%;">
+    </span> <b style="color: #FFDB58;font-size: 30px;font-family: monospace;
+    padding-right: 150px;margin-left: 5px;">DietDesk</b>
+    
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/DietDesk/jsp/index.jsp">
+          <i class="fa-solid fa-house"></i>Home</a>
+        </li>
+        
+        <li class="nav-item">
+          <a class="nav-link" href="/DietDesk/jsp/about_us.jsp">AboutUs</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/DietDesk/jsp/contact_us.jsp">ContactUs</a>
+        </li>
+  
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Registration
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" style="color: black;" href="/DietDesk/dietitian/dietitian_registration.jsp">Dietitian</a></li>
+            <li><a class="dropdown-item" style="color: black;" href="/DietDesk/user/user_registration.jsp">User</a></li>
+          </ul>
+        </li>
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Login
+          </a>
+          <ul class="dropdown-menu">
+          <li><a class="dropdown-item" style="color: black;" href="/DietDesk/admin/admin_login.jsp">Admin</a></li>
+            <li><a class="dropdown-item" style="color: black;" href="/DietDesk/dietitian/dietitian_login.jsp">Dietitian</a></li>
+            <li><a class="dropdown-item" style="color: black;" href="/DietDesk/user/user_login.jsp">User</a></li>
+          </ul>
+        </li>
+        
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Blogs
+          </a>
+          <ul class="dropdown-menu">
+          <li><a class="dropdown-item" style="color: black;" href="/DietDesk/jsp/about_food.jsp">AboutFoods</a></li>
+            <li><a class="dropdown-item" style="color: black;" href="/DietDesk/jsp/diseases.jsp">Diseases</a></li>
+            <li><a class="dropdown-item" style="color: black;" href="/DietDesk/jsp/diet_rules.jsp">DietRules</a></li>
+          </ul>
+        </li>
+        
+        <!-- <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/DietDesk/jsp/fitness_form.jsp">
+          DietPlan</a>
+        </li> -->
+        
+      </ul>
+      <!-- <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form> -->
+    </div>
+  </div>
+</nav>

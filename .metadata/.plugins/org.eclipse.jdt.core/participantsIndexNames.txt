@@ -1,0 +1,13 @@
+INDEX VERSION 1.134
+D:\internship_new\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2786719955.index
+\DietDesk\src\main\java
+D:\internship_new\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\342877470.index
+\DietDesk\src\main\java
+D:\internship_new\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1555451039.index
+\DietDesk\src\main\java
+D:\internship_new\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3850180493.index
+\DietDesk\src\main\java
+D:\internship_new\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1011667120.index
+\DietDesk\src\main\java
+D:\internship_new\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3714379839.index
+\DietDesk\src\main\java

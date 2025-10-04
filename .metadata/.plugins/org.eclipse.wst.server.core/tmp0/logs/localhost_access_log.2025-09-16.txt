@@ -1,0 +1,7 @@
+127.0.0.1 - - [16/Sep/2025:08:40:57 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [16/Sep/2025:08:41:11 +0530] "GET /DietDesk/jsp/contact_us.jsp HTTP/1.1" 200 12134
+0:0:0:0:0:0:0:1 - - [16/Sep/2025:08:41:37 +0530] "GET /DietDesk/jsp/index.jsp HTTP/1.1" 200 11873
+0:0:0:0:0:0:0:1 - - [16/Sep/2025:08:41:37 +0530] "GET /DietDesk/dietitianPic/dietitian11Girl.jpg HTTP/1.1" 304 -
+127.0.0.1 - - [16/Sep/2025:10:59:51 +0530] "GET / HTTP/1.1" 404 751
+0:0:0:0:0:0:0:1 - - [16/Sep/2025:11:00:10 +0530] "GET /DietDesk/ HTTP/1.1" 200 11873
+0:0:0:0:0:0:0:1 - - [16/Sep/2025:11:15:08 +0530] "GET /DietDesk/jsp/diet_rules.jsp HTTP/1.1" 200 9502
